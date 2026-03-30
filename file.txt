@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 Hello Practical 4
+=======
+Feature work
+>>>>>>> 50661803a73c4d080946826280a37fc9cf67c045
+New feature added
